@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NoRequiredUnlockPerk", "NoRequiredUnlockPerk\NoRequiredUnlockPerk.csproj", "{9DEA5D50-8FF0-4FB2-AC0E-AD6EB0AE2BCB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9DEA5D50-8FF0-4FB2-AC0E-AD6EB0AE2BCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DEA5D50-8FF0-4FB2-AC0E-AD6EB0AE2BCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DEA5D50-8FF0-4FB2-AC0E-AD6EB0AE2BCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DEA5D50-8FF0-4FB2-AC0E-AD6EB0AE2BCB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
